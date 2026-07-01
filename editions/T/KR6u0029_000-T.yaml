@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6u0029/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大辯邪正經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2893.xml
+    old_id: T85n2893
+hash: sha256:ea6dfc2fd67c980de940d94575d8b9ad5f85c28f39e5e45e0d65f6ac8a9ccc90

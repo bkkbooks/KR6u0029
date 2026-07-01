@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6u0029/T/v1
+canonical_location: https://kanripo.org/bkk/KR6u0029/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大辯邪正經
+  identifiers:
+    krp: KR6u0029
+    cbeta: T85n2893
+    cbeta_old_id: T85n2893
+    authorityid: CA0004908
+    json_key: T2893
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2893.xml
+    old_id: T85n2893
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0029_000-T.yaml, hash: 'sha256:ea6dfc2fd67c980de940d94575d8b9ad5f85c28f39e5e45e0d65f6ac8a9ccc90'}
+  - {seq: 1, filename: KR6u0029_001-T.yaml, hash: 'sha256:ad8e8764f8e392584661fccf6aa8a9a572cf25e57c3da6e90dd6660d56ee7c88'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6u0029_000-T.markers.yaml, hash: 'sha256:d08c6a1c753746e4bb13a1f9a1839debf67334f45148933fa0ff1051084afbcb'}
+  - {seq: 1, role: markers, filename: assets/KR6u0029_001-T.markers.yaml, hash: 'sha256:c07098ad3d6885611bfa0b207a6c7601bb90a0706155c9c88a4da460d4da4a6b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0029_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3362
+  label: 佛說大辯邪正經
+  type: juan
+  level: 1
+hash: sha256:09aac7fc02830733460960bca2e3d6b27ac909d7c56930339922498bcc6e8ef9
