@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0029_000.yaml, hash: 'sha256:ea6dfc2fd67c980de940d94575d8b9ad5f85c28f39e5e45e0d65f6ac8a9ccc90'}
-  - {seq: 1, filename: KR6u0029_001.yaml, hash: 'sha256:661be25317e6eed5262d74eb2b69e12f1c3336ce3e5952e36dc7a273a7e48f52'}
+  - {seq: 1, filename: KR6u0029_001.yaml, hash: 'sha256:ad8e8764f8e392584661fccf6aa8a9a572cf25e57c3da6e90dd6660d56ee7c88'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0029_001.markers.yaml, hash: 'sha256:8e8e2496f39f06e4b232627e9f48ddde7ccf225e5664295bea288adc369f79be'}
+  - {seq: 0, role: markers, filename: assets/KR6u0029_000.markers.yaml, hash: 'sha256:42339dedbad1d753330cda48a3db7451aec7325d000a7d400cdeea1031b798fb'}
+  - {seq: 1, role: markers, filename: assets/KR6u0029_001.markers.yaml, hash: 'sha256:ecc49895df9f56e2698a79403721cdb64f7b32128a8f59a06aa2e046d8c9fcf5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 佛說大辯邪正經
   type: juan
   level: 1
-hash: sha256:8b8e878602e88c8e33074988f17c95b4870cb2837857deeb979564409d1923de
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b6c2da3c7db6f661d05da1efd2b703ddfecfab9e28fc970343eb6a4460a5d43a
