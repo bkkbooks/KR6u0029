@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6u0029/v1
 canonical_location: https://kanripo.org/bkk/KR6u0029/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大辯邪正經
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0029_000.yaml, hash: 'sha256:ea6dfc2fd67c980de940d94575d8b9ad5f85c28f39e5e45e0d65f6ac8a9ccc90'}
-  - {seq: 1, filename: KR6u0029_001.yaml, hash: 'sha256:ad8e8764f8e392584661fccf6aa8a9a572cf25e57c3da6e90dd6660d56ee7c88'}
+  - {seq: 1, filename: KR6u0029_001.yaml, hash: 'sha256:5ace0b7d663381fba762cc105e249a7f5598e50c14d26caf0bb8f55d491e62e8'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6u0029_000.markers.yaml, hash: 'sha256:42339dedbad1d753330cda48a3db7451aec7325d000a7d400cdeea1031b798fb'}
-  - {seq: 1, role: markers, filename: assets/KR6u0029_001.markers.yaml, hash: 'sha256:ecc49895df9f56e2698a79403721cdb64f7b32128a8f59a06aa2e046d8c9fcf5'}
+  - {seq: 1, role: markers, filename: assets/KR6u0029_001.markers.yaml, hash: 'sha256:3782f53a3d8a1786fea25160f1f7c8fcbf96616a1250798b02cc5dd54ce6d095'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 佛說大辯邪正經
   type: juan
   level: 1
-hash: sha256:b6c2da3c7db6f661d05da1efd2b703ddfecfab9e28fc970343eb6a4460a5d43a
+hash: sha256:c679c889a749138924569196511932e208a47aa80b7619fccfa0109945d699cb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
